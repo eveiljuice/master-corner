@@ -1,0 +1,48 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Cache
+/cache/*.cache
+!/cache/.gitkeep
+
+# Logs
+/logs/*.log
+!/logs/.gitkeep
+
+# Uploads (keep structure, ignore files)
+/public/assets/uploads/**/*
+!/public/assets/uploads/.gitkeep
+!/public/assets/uploads/products/.gitkeep
+!/public/assets/uploads/users/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OSPanel specific
+.osp/
+
+# Composer (if added later)
+/vendor/
+composer.lock
+
+# Temporary/test files
+test_*.php
+temp/
+tmp/
+
+# Build artifacts
+*.cache
+*.tmp
+
+# Diagrams (if not needed in version control)
+*.mmd
